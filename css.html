@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Portfolio Section</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<!-- This navigation lets users move around the portfolio. -->
+<nav class="navbar">
+<div class="logo">
+Sandip Portfolio
+</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="fullstack.html">Full Stack</a>
+<a href="html.html">HTML</a>
+<a href="css.html">CSS</a>
+<a href="bootstrap.html">Bootstrap</a>
+<a href="javascript.html">JavaScript</a>
+</div>
+</nav>
+<!-- HERO -->
+<!-- This top section introduces the CSS topic. -->
+<section class="hero">
+<h1>CSS</h1>
+<p>
+CSS (Cascading Style Sheets) is used to style and present web pages.
+It controls colours, fonts, spacing, layout, animations and responsive
+behaviour. I learned that CSS is what changes a plain HTML page into
+something that feels designed and easier to use.
+</p>
+</section>
+<!-- WHAT IS CSS -->
+<!-- This explains what CSS does on a website. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">What is CSS?</h2>
+<div class="card">
+<p>
+CSS separates the design of a website from its HTML structure.
+While HTML explains what the content is, CSS decides how that
+content should look. It can change text styles, arrange elements
+into layouts, add hover effects and adjust the design for mobile
+or desktop screens.
+</p>
+<br>
+<p>
+I see CSS as the part that turns a plain web page into a finished
+user interface. It helps make websites more attractive, easier to
+read and more comfortable to use by controlling the visual details
+of each section. It also keeps the design separate from the HTML,
+which makes the code easier to manage.
+</p>
+</div>
+</div>
+</section>
+<!-- FLEXBOX PLAYGROUND -->
+<!-- These buttons change the Flexbox layout live. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Interactive Flexbox Playground</h2>
+<p>Change the layout by clicking the buttons.</p>
+<p>
+This playground helped me see how Flexbox changes the direction
+and alignment of items. Row and column control the main layout,
+while center and space between control how the boxes are
+positioned inside the container.
+</p>
+<div class="learning-note">
+<strong>What to notice:</strong>
+each button changes a Flexbox property on the same container. This
+shows that layout can be controlled by changing CSS rules instead of
+moving the HTML elements manually.
+</div>
+<br>
+<div class="button-group">
+<button class="btn btn-outline" onclick="setRow()">Row Layout</button>
+<button class="btn btn-outline" onclick="setColumn()">Column Layout</button>
+<button class="btn btn-outline" onclick="setCenter()">Center Items</button>
+<button class="btn btn-outline" onclick="setSpaceBetween()">Space Between</button>
+</div>
+<br><br>
+<div id="flexDemo" class="flex-demo">
+<div class="flex-box">
+1
+</div>
+<div class="flex-box">
+2
+</div>
+<div class="flex-box">
+3
+</div>
+</div>
+</div>
+</section>
+<!-- LIVE STYLE TESTER -->
+<!-- This tester changes CSS values and shows the result. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live CSS Style Tester</h2>
+<p>
+With this live example, the user can change a few CSS values and see
+the result straight away. I added it because CSS is easier to
+understand when the visual change happens on the screen.
+</p>
+<div class="learning-note">
+<strong>What this shows:</strong>
+changing the colour, border radius and padding changes how the
+same box looks. The HTML stays the same, but the CSS values
+change the presentation.
+</div>
+<br>
+<div class="card">
+<div class="style-tester">
+<div class="style-controls">
+<!-- These inputs control the preview box styles. -->
+<label>
+Box colour
+<input type="color" id="styleColour" value="#4f46e5" aria-label="Choose box colour" oninput="updateStyleTester()">
+</label>
+<label>
+Rounded corners
+<input type="range" id="styleRadius" min="0" max="40" value="16" aria-label="Change border radius" oninput="updateStyleTester()">
+</label>
+<label>
+Inside spacing (padding)
+<input type="range" id="styleSpacing" min="10" max="80" value="24" aria-label="Change padding" oninput="updateStyleTester()">
+</label>
+</div>
+<div>
+<div id="styleTesterBox" class="style-preview-box">
+Live CSS preview
+</div>
+<div id="styleOutput" class="style-code">
+background: #4f46e5; border-radius: 16px; padding: 24px;
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CSS ANIMATION -->
+<!-- This example uses JavaScript to trigger a CSS transform. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">CSS Animation Demo</h2>
+<p>Click the button to trigger a simple animation.</p>
+<p>
+The box rotates and grows slightly because JavaScript changes its
+transform style, while CSS handles the smooth transition effect.
+</p>
+<br>
+<button class="btn btn-primary" onclick="animateBox()">Animate Box</button>
+<br><br>
+<div id="animateBox" class="flex-box">
+CSS
+</div>
+</div>
+</section>
+<!-- HOVER EFFECTS -->
+<!-- These cards show hover feedback. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Hover Effects</h2>
+<div class="grid">
+<div class="card">
+<h3>Card One</h3>
+<p>
+Hover over this card
+to see the effect.
+</p>
+<div class="learning-note">
+This card moves upward on hover, which gives the user visual
+feedback that the element is interactive.
+</div>
+</div>
+<div class="card">
+<h3>Card Two</h3>
+<p>
+CSS transitions create
+smooth user experiences.
+</p>
+<div class="learning-note">
+Transitions stop the change from feeling sudden by animating
+it over a short time.
+</div>
+</div>
+<div class="card">
+<h3>Card Three</h3>
+<p>
+Hover effects improve
+visual feedback.
+</p>
+<div class="learning-note">
+Small hover effects can make a page feel more polished without
+changing the content.
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- RESPONSIVE DESIGN -->
+<!-- This shows how CSS helps a page work on smaller screens. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Responsive Design</h2>
+<div class="card">
+<p>
+Responsive design allows websites to adapt to different screen
+sizes. This means the same page can still be readable and usable
+on a phone, tablet or laptop. CSS media queries are used to change
+layout rules when the screen becomes smaller or larger.
+</p>
+<div class="learning-note">
+<strong>How I used this idea:</strong>
+this portfolio uses responsive rules so grids and code examples
+stack on smaller screens. That makes the content easier to read on
+mobile instead of forcing the user to zoom or scroll sideways.
+</div>
+<br>
+<pre>
+@media(max-width:768px){
+.container{
+width:100%;
+}
+}
+</pre>
+</div>
+</div>
+</section>
+<!-- COLORS -->
+<!-- These boxes show colours used for different meanings. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Colour Palette Example</h2>
+<div class="box-container">
+<div class="flex-box" style="background:#3b82f6">
+Primary
+</div>
+<div class="flex-box" style="background:#22c55e">
+Success
+</div>
+<div class="flex-box" style="background:#f59e0b">
+Warning
+</div>
+<div class="flex-box" style="background:#ef4444">
+Danger
+</div>
+</div>
+<div class="learning-note">
+<strong>Why colours matter:</strong>
+colours are not only decoration. They help show meaning, such as
+success, warning or danger, but they still need enough contrast so
+the text remains readable.
+</div>
+</div>
+</section>
+<!-- REFLECTION -->
+<!-- This is my reflection about learning CSS. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Reflection</h2>
+<div class="card">
+<p>
+CSS helped me understand how much design affects a website. A page
+can have correct HTML, but without good spacing, colour and layout,
+it can still feel difficult to read.
+</p>
+<br>
+<p>
+The live examples helped me because I could change a property and
+see the result straight away. That made Flexbox, spacing and
+responsive design easier to understand.
+</p>
+<br>
+<p>
+Flexbox was one of the most useful CSS topics for me. Testing each
+button showed me how small property changes can move the whole
+layout, which is something I did not fully understand at first.
+</p>
+</div>
+</div>
+</section>
+<footer>
+<p>Created by Sandip</p>
+<p>CET138 ePortfolio</p>
+</footer>
+<script src="assets/js/script.js">
+</script>
+<!-- This script runs the Flexbox, animation and style tester examples. -->
+</body>
+</html>

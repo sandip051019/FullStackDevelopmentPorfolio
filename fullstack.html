@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Full Stack Development</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- ======================
+NAVBAR
+======================= -->
+<!-- This navigation is repeated so the pages are easy to move between. -->
+<nav class="navbar">
+<div class="logo">
+Sandip Portfolio
+</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="fullstack.html">Full Stack</a>
+<a href="html.html">HTML</a>
+<a href="css.html">CSS</a>
+<a href="bootstrap.html">Bootstrap</a>
+<a href="javascript.html">JavaScript</a>
+</div>
+</nav>
+<!-- ======================
+PAGE HEADER
+======================= -->
+<!-- This introduces the full stack development topic. -->
+<section class="hero">
+<h1>Full Stack Development</h1>
+<p>
+Full Stack Development means building a web application from the
+part the user sees to the logic and data behind it. In simple terms,
+the frontend shows the page, the backend handles the request, and
+the database stores or provides the information needed by the system.
+</p>
+</section>
+<!-- ======================
+OVERVIEW
+======================= -->
+<!-- This part explains what full stack development means. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">What is Full Stack Development?</h2>
+<div class="card">
+<p>
+A Full Stack Developer needs to understand how the main parts of
+a web application connect. The frontend is where the user clicks,
+types and reads information. The backend receives those actions
+and decides what should happen next. The database keeps the data
+so the application can remember users, products, messages or other
+records.
+</p>
+<br>
+<p>
+A simple login form is a good example. The user enters details on
+the frontend, the backend checks them, the database confirms if
+the account exists, and then the result is sent back to the page.
+This helped me understand that a dynamic web application is a
+system made from connected parts, not just one web page.
+</p>
+</div>
+</div>
+</section>
+<!-- ======================
+FULL STACK COMPONENTS
+======================= -->
+<!-- These cards break the topic into frontend, backend and database. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Main Components</h2>
+<div class="grid">
+<div class="card">
+<h3>Frontend</h3>
+<p>
+The frontend is the visual and interactive part of a website.
+It includes the page layout, buttons, forms, navigation and
+content that users see in the browser.
+</p>
+<br>
+<strong>Technologies:</strong>
+<p>
+HTML, CSS,
+JavaScript,
+Bootstrap
+</p>
+</div>
+<div class="card">
+<h3>Backend</h3>
+<p>
+The backend runs on the server and handles the hidden work of
+the application. It receives requests, checks data, applies
+business rules and sends responses back to the frontend.
+</p>
+<br>
+<strong>Technologies:</strong>
+<p>
+PHP, Node.js,
+Python, Java
+</p>
+</div>
+<div class="card">
+<h3>Database</h3>
+<p>
+The database stores and organises the information used by an
+application, such as users, products, messages or results. It
+allows data to be saved, searched, updated and reused.
+</p>
+<br>
+<strong>Examples:</strong>
+<p>
+MySQL,
+PostgreSQL,
+MongoDB
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================
+INTERACTIVE DEMO
+======================= -->
+<!-- This live example shows a request moving through each layer. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Interactive Request Flow</h2>
+<p>
+Click the button below to simulate a login request moving through
+a web application.
+</p>
+<p>
+The example is simple, but it helped me show the order of the
+process. A user action starts on the frontend, the backend checks
+the request, and the database may be used before the result comes
+back to the user.
+</p>
+<div class="learning-note">
+<strong>What I was trying to show:</strong>
+when the simulation runs, each box becomes active in order. I used
+this to represent how a request travels through a full stack system.
+The example is simple, but it helped me understand the journey from
+the user action to the final response.
+</div>
+<br>
+<div id="flowMessage" class="learning-note">
+Click the simulation button to see what each layer does.
+</div>
+<br>
+<div class="box-container">
+<!-- Each box lights up when that part of the request is reached. -->
+<div class="step">
+User
+</div>
+<div class="step">
+Frontend
+</div>
+<div class="step">
+Backend
+</div>
+<div class="step">
+Database
+</div>
+</div>
+<br>
+<button class="btn btn-primary" onclick="simulateFlow()">Run Simulation</button>
+</div>
+</section>
+<!-- ======================
+REAL WORLD EXAMPLE
+======================= -->
+<!-- This example connects the idea to a normal shopping website. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Real World Example</h2>
+<div class="card">
+<h3>Online Shopping Website</h3>
+<br>
+<p>
+When a customer logs in to an online shopping website, the
+application has to check more than just the design of the page.
+The process might work like this:
+</p>
+<br>
+<ul>
+<li>User enters email and password.</li>
+<li>Frontend sends request.</li>
+<li>Backend checks credentials.</li>
+<li>Database verifies user.</li>
+<li>Login result is returned and the customer can access their account.</li>
+</ul>
+<div class="learning-note">
+<strong>Why this matters:</strong>
+this helped me show how full stack development supports real
+user tasks. If one layer fails, such as the database not responding,
+the whole login process may stop working.
+</div>
+</div>
+</div>
+</section>
+<!-- ======================
+REFLECTION
+======================= -->
+<!-- This is my reflection about what I learned from this topic. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Reflection</h2>
+<div class="card">
+<p>
+Full Stack Development helped me see the bigger picture of web
+development. A website is not only the page the user sees; it also
+needs logic, data and communication between different parts.
+</p>
+<br>
+<p>
+At first, I thought full stack development mainly meant learning
+several programming languages. Now I understand that it is more
+about how the frontend, backend and database work together.
+</p>
+<br>
+<p>
+The request flow activity made this clearer because I could see
+the order of the process. It also made me think about where errors
+could happen, such as invalid input or missing database records.
+</p>
+</div>
+</div>
+</section>
+<footer>
+<p>Created by Sandip</p>
+<p>CET138 ePortfolio</p>
+</footer>
+<script src="assets/js/script.js">
+</script>
+<!-- This script runs the request flow simulation. -->
+</body>
+</html>

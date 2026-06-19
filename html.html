@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Portfolio Section</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- ======================
+NAVBAR
+======================= -->
+<!-- This navigation links to the other portfolio pages. -->
+<nav class="navbar">
+<div class="logo">
+Sandip Portfolio
+</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="fullstack.html">Full Stack</a>
+<a href="html.html">HTML</a>
+<a href="css.html">CSS</a>
+<a href="bootstrap.html">Bootstrap</a>
+<a href="javascript.html">JavaScript</a>
+</div>
+</nav>
+<!-- ======================
+HERO
+======================= -->
+<!-- This heading introduces the HTML page. -->
+<section class="hero">
+<h1>HTML</h1>
+<p>
+HTML (HyperText Markup Language) provides the basic structure of a
+web page. I think of it as skeleton or blueprint of a website that tells what
+each piece of content is.
+</p>
+</section>
+<!-- ======================
+WHAT IS HTML
+======================= -->
+<!-- This section explains HTML in simple words. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">What is HTML?</h2>
+<div class="card">
+<p>
+HTML is the foundation of every website because it describes the
+content and structure of a page. A browser reads HTML tags and
+displays them as visible elements such as headings, paragraphs,
+buttons, images and forms.
+</p>
+<br>
+<p>
+I understand HTML as the skeleton of a website. Without HTML, the
+page would not have organised content for CSS to style or
+JavaScript to make interactive. I also learned that good HTML is
+not only about making something appear on screen; it should also
+use meaningful tags so the page is easier to read and more
+accessible.
+</p>
+</div>
+</div>
+</section>
+<!-- ======================
+LIVE HTML EDITOR
+======================= -->
+<!-- This live editor lets the user try HTML code. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live HTML Playground</h2>
+<p>Edit the HTML code and click preview to see the output.</p>
+<p>
+When I use this live example, I can see that HTML controls the structure of the
+page. When the code is changed, the preview changes as well. It
+helped me understand that the browser reads the tags and turns
+them into visible elements.
+</p>
+<div class="learning-note">
+<strong>How it works:</strong>
+the text area contains HTML code. When the button is clicked,
+JavaScript copies that code into the preview box. This helped me see
+that the browser reads tags such as h1, p and button and turns them
+into visible page elements.
+</div>
+<br>
+<div class="code-grid">
+<div>
+<textarea id="htmlInput">
+<h1>Hello World</h1>
+<p>This is my HTML example.</p>
+<button>Click Me</button>
+</textarea>
+<br><br>
+<button class="btn btn-primary" onclick="updatePreview()">Run Example</button>
+<!-- This button sends the typed HTML into the preview box. -->
+</div>
+<div id="preview" class="preview">
+</div>
+</div>
+</div>
+</section>
+<!-- ======================
+HTML ELEMENTS
+======================= -->
+<!-- These cards show some common HTML elements. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Common HTML Elements</h2>
+<div class="grid">
+<div class="card">
+<h3>Headings</h3>
+<pre>
+&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;h2&gt;Sub Heading&lt;/h2&gt;
+</pre>
+<p>
+Headings create a clear title structure and help users scan
+the page.
+</p>
+</div>
+<div class="card">
+<h3>Paragraphs</h3>
+<pre>
+&lt;p&gt;
+Paragraph text
+&lt;/p&gt;
+</pre>
+<p>Paragraphs are used for normal written content and explanations.</p>
+</div>
+<div class="card">
+<h3>Links</h3>
+<pre>
+&lt;a href="#"&gt;
+Visit Website
+&lt;/a&gt;
+</pre>
+<p>
+Links connect one page to another and are important for site
+navigation.
+</p>
+</div>
+<div class="card">
+<h3>Images</h3>
+<pre>
+&lt;img src="image.jpg"&gt;
+</pre>
+<p>
+Images add visual information, but they should normally include
+useful alternative text for accessibility.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================
+HTML FORM EXAMPLE
+======================= -->
+<!-- This form shows basic input fields. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">HTML Form Example</h2>
+<div class="card">
+<p>
+Forms allow users to enter information. In a real website, this data could be sent to a server for processing, such as creating an account or sending a message.
+</p>
+<br>
+<form>
+<input type="text" aria-label="Your Name" placeholder="Your Name">
+<br><br>
+<input type="email" aria-label="Email Address" placeholder="Email Address">
+<br><br>
+<button type="button" class="btn btn-primary">Submit</button>
+</form>
+</div>
+</div>
+</section>
+<!-- ======================
+TABLE EXAMPLE
+======================= -->
+<!-- This table shows data in rows and columns. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">HTML Table Example</h2>
+<div class="card">
+<p>
+Tables are useful when information needs to be shown in rows and
+columns. I used this small table to practise how th tags create headings
+and td tags create normal data cells.
+</p>
+<br>
+<table border="1" width="100%">
+<tr>
+<th>Name</th>
+<th>Country</th>
+</tr>
+<tr>
+<td>Messi</td>
+<td>Argentina</td>
+</tr>
+<tr>
+<td>Ronaldo</td>
+<td>Portugal</td>
+</tr>
+<tr>
+<td>Neymar</td>
+<td>Brazil</td>
+</tr>
+</table>
+</div>
+</div>
+</section>
+<!-- ======================
+SEMANTIC HTML
+======================= -->
+<!-- Semantic tags make the page structure clearer. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Semantic HTML</h2>
+<div class="card">
+<pre>
+&lt;header&gt;
+&lt;nav&gt;
+&lt;main&gt;
+&lt;section&gt;
+&lt;article&gt;
+&lt;footer&gt;
+</pre>
+<br>
+<p>
+In HTML, a semantic tag is a tag that clearly describes its meaning to both the browser and the developer. The word "semantic" literally means "relating to meaning."Instead of just being a generic box on the screen, a semantic tag tells you exactly what kind of content lives inside it.
+</p>
+</div>
+</div>
+</section>
+<!-- ======================
+REFLECTION
+======================= -->
+<!-- This is my short reflection about learning HTML. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Reflection</h2>
+<div class="card">
+<p>
+HTML helped me understand that every web page needs a clear
+structure before styling or JavaScript is added. The live preview
+was useful because I could edit a tag and see the result straight
+away.
+</p>
+<br>
+<p>
+I also learned why semantic HTML matters. Tags such as nav,
+section and footer make the code easier to follow, and they also
+help accessibility. I tried to use those tags throughout this
+portfolio.
+</p>
+</div>
+</div>
+</section>
+<footer>
+<p>Created by Sandip</p>
+<p>CET138 ePortfolio</p>
+</footer>
+<script src="assets/js/script.js">
+</script>
+<!-- This script runs the HTML preview example. -->
+</body>
+</html>

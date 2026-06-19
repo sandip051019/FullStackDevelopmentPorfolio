@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap Framework</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<!-- This navigation links all the portfolio pages together. -->
+<nav class="navbar">
+<div class="logo">Sandip Portfolio</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="fullstack.html">Full Stack</a>
+<a href="html.html">HTML</a>
+<a href="css.html">CSS</a>
+<a href="bootstrap.html">Bootstrap</a>
+<a href="javascript.html">JavaScript</a>
+</div>
+</nav>
+<section class="hero">
+<!-- This heading introduces the Bootstrap page. -->
+<h1>Bootstrap Framework</h1>
+<p>Bootstrap is a front-end framework that helps developers create responsive websites more quickly. It provides ready-made classes for layouts, buttons, cards, navigation, modals and other common interface elements, so developers do not have to write every style from the beginning.</p>
+</section>
+<!-- INTRODUCTION -->
+<!-- This section explains what Bootstrap is used for. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">What is Bootstrap?</h2>
+<div class="card">
+<p>
+Bootstrap is a popular CSS framework that provides ready-made classes for
+layouts, buttons, forms, navigation bars and many other UI components. I
+understand it as a toolkit that gives developers a strong starting point. The
+page can then be customised with our own CSS when the default Bootstrap design
+needs to match a specific style.
+</p>
+<br>
+<p>
+In this section I used Bootstrap classes such as container, row, col-md-4, btn,
+card and modal. This helped me understand how frameworks support real projects
+by saving time, reducing repeated CSS code and keeping components consistent
+across the page.
+</p>
+</div>
+</div>
+</section>
+<!-- GRID SYSTEM -->
+<!-- This live grid shows how Bootstrap columns work. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live Bootstrap Grid System</h2>
+<p>
+The grid example uses one row with three responsive columns.
+On medium and larger screens, col-md-4 gives each column one
+third of the available width. On smaller screens, Bootstrap
+can stack the columns automatically.
+</p>
+<div class="learning-note">
+<strong>How it works:</strong>
+the row class creates a horizontal group and the col-md-4 classes divide it
+into three equal columns on medium screens and above. This is useful because
+Bootstrap already includes responsive rules, so the layout adjusts without me
+writing another media query for it.
+</div>
+<br>
+<div class="row text-center">
+<div class="col-md-4 mb-3">
+<div class="p-4 bg-primary text-white rounded">
+Column 1
+</div>
+</div>
+<div class="col-md-4 mb-3">
+<div class="p-4 bg-success text-white rounded">
+Column 2
+</div>
+</div>
+<div class="col-md-4 mb-3">
+<div class="p-4 bg-warning text-dark rounded">
+Column 3
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BUTTONS -->
+<!-- These buttons use Bootstrap button colour classes. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live Bootstrap Buttons</h2>
+<button class="btn btn-primary">Primary</button>
+<button class="btn btn-success">Success</button>
+<button class="btn btn-danger">Danger</button>
+<button class="btn btn-warning">Warning</button>
+<div class="learning-note">
+<strong>What I noticed:</strong>
+Bootstrap button classes change the colour and appearance of the same button
+element. This is helpful because buttons can show different meanings, such as
+primary action, success, danger or warning.
+</div>
+</div>
+</section>
+<!-- CARDS -->
+<!-- Cards keep related information in separate blocks. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Bootstrap Cards</h2>
+<p>
+Cards are useful because they keep related information together. Here, each card
+summarises one part of a full stack application so the content is easier to scan.
+</p>
+<br>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-body">
+<h5 class="card-title">Frontend</h5>
+<p>
+The frontend includes the visible parts of a website, such as the layout,
+content, styling and interactive behaviour created with HTML, CSS and
+JavaScript.
+</p>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-body">
+<h5 class="card-title">Backend</h5>
+<p>
+The backend processes requests, handles application logic and decides what data
+should be sent back to the user.
+</p>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-body">
+<h5 class="card-title">Database</h5>
+<p>
+The database stores information securely so it can be retrieved, changed and
+used again when the application needs it.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ACCORDION -->
+<!-- This accordion can show and hide information. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live Bootstrap Accordion</h2>
+<div class="accordion" id="accordionExample">
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">What is Bootstrap?</button>
+</h2>
+<div id="collapseOne" class="accordion-collapse collapse show">
+<div class="accordion-body">
+Bootstrap helps developers create responsive websites faster by providing a
+tested set of layout rules, components and helper classes that work across
+different screen sizes.
+I used the accordion to show how Bootstrap can hide and reveal information
+without needing a large custom script.
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MODAL -->
+<!-- This button opens a Bootstrap pop-up modal. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live Bootstrap Modal</h2>
+<p>
+The modal uses Bootstrap data attributes such as
+data-bs-toggle and data-bs-target. These attributes connect
+the button to the pop-up component without needing to write
+custom JavaScript for opening and closing it.
+</p>
+<div class="learning-note">
+<strong>Why this is useful:</strong>
+modals are often used for messages, forms or confirmations. Bootstrap already
+handles the opening, closing and background overlay, so the developer can focus
+on the content inside the modal.
+</div>
+<br>
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#demoModal">Open Modal</button>
+<div class="modal fade" id="demoModal">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title">Bootstrap Modal</h5>
+<button class="btn-close" data-bs-dismiss="modal">
+</button>
+</div>
+<div class="modal-body">
+This pop-up shows one Bootstrap component working on the page.
+</div>
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CAROUSEL -->
+<!-- This carousel shows more than one image in the same area. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live Bootstrap Carousel</h2>
+<p>
+The carousel is a Bootstrap component for showing several images or pieces of
+content in the same space. It uses Bootstrap classes and controls to move
+between slides.
+</p>
+<br>
+<div id="carouselExample" class="carousel slide">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="https://picsum.photos/1000/350?random=1" class="d-block w-100" alt="Bootstrap carousel slide one">
+</div>
+<div class="carousel-item">
+<img src="https://picsum.photos/1000/350?random=2" class="d-block w-100" alt="Bootstrap carousel slide two">
+</div>
+<div class="carousel-item">
+<img src="https://picsum.photos/1000/350?random=3" class="d-block w-100" alt="Bootstrap carousel slide three">
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon">
+</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon">
+</span>
+</button>
+</div>
+</div>
+</section>
+<!-- REFLECTION -->
+<!-- This is my reflection about using Bootstrap. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Reflection</h2>
+<div class="card">
+<p>
+Bootstrap was useful because it gave me ready-made components that already work
+well on different screen sizes. I still had to understand the classes, but it
+made the page quicker to build.
+</p>
+<br>
+<p>
+The grid system was the clearest part for me. When I used row and col-md-4, I
+could see how the columns fit across the page and then stack on smaller screens.
+</p>
+<br>
+<p>
+Using Bootstrap also showed me why frameworks are used in real projects. They
+save time, but they still need to be customised so the website does not look too
+plain or copied from a template.
+</p>
+</div>
+</div>
+</section>
+<footer>
+<p>Created by Sandip</p>
+<p>CET138 ePortfolio</p>
+</footer>
+<script src="assets/js/script.js"></script>
+<!-- This shared script is used by the portfolio pages. -->
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- This navigation opens the other portfolio pages. -->
+<nav class="navbar">
+<div class="logo">
+Sandip Portfolio
+</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="fullstack.html">Full Stack</a>
+<a href="html.html">HTML</a>
+<a href="css.html">CSS</a>
+<a href="bootstrap.html">Bootstrap</a>
+<a href="javascript.html">JavaScript</a>
+</div>
+</nav>
+<section class="hero">
+<!-- This heading introduces the JavaScript page. -->
+<h1>JavaScript</h1>
+<p>
+JavaScript adds interactivity and dynamic functionality to websites. It allows
+developers to respond to user actions, update page content, validate forms,
+perform calculations and create pages that feel active instead of static.
+</p>
+</section>
+<!-- INTRODUCTION -->
+<!-- This section explains what JavaScript adds to a page. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">What is JavaScript?</h2>
+<div class="card">
+<p>
+JavaScript is a programming language used to make web pages interactive. While
+HTML gives the page structure and CSS controls the design, JavaScript controls
+the behaviour. It can read values from inputs, make decisions with conditions,
+run functions and change the page without needing to reload it.
+</p>
+<br>
+<p>
+For example, when a user clicks a button, JavaScript can run a function, check
+the input, change text on the page or display a result. This makes it very
+important for creating websites where users can interact with the content.
+</p>
+</div>
+</div>
+</section>
+<!-- PERSONAL CALCULATOR -->
+<!-- This is the main live calculator example. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Live Calculator Example</h2>
+<div class="card">
+<p>
+This is my main JavaScript example. I changed it into a real calculator layout
+because it looks closer to something a user would recognise and use.
+</p>
+<p>
+The buttons add numbers and operators to the display. When the equals button is
+pressed, JavaScript calculates the answer and shows it in the same display. The
+clear and delete buttons are included because a normal calculator needs a way to
+correct mistakes.
+</p>
+<div class="learning-note">
+<strong>How it works:</strong>
+each calculator button calls a JavaScript function. The function updates the
+display, removes the last character, clears everything, or works out the final
+answer. Making this helped me practise events, strings, conditions and output.
+</div>
+<br>
+<div class="calculator">
+<input type="text" id="calculatorDisplay" aria-label="Calculator display" value="0" readonly>
+<div class="calculator-grid">
+<!-- Each calculator button runs a JavaScript function. -->
+<button onclick="clearCalc()" class="calc-action">C</button>
+<button onclick="deleteCalc()" class="calc-action">DEL</button>
+<button onclick="pressCalc('÷')" class="calc-operator">÷</button>
+<button onclick="pressCalc('x')" class="calc-operator">x</button>
+<button onclick="pressCalc('7')">7</button>
+<button onclick="pressCalc('8')">8</button>
+<button onclick="pressCalc('9')">9</button>
+<button onclick="pressCalc('-')" class="calc-operator">-</button>
+<button onclick="pressCalc('4')">4</button>
+<button onclick="pressCalc('5')">5</button>
+<button onclick="pressCalc('6')">6</button>
+<button onclick="pressCalc('+')" class="calc-operator">+</button>
+<button onclick="pressCalc('1')">1</button>
+<button onclick="pressCalc('2')">2</button>
+<button onclick="pressCalc('3')">3</button>
+<button onclick="calculateReal()" class="calc-equals">=</button>
+<button onclick="pressCalc('0')" class="calc-zero">0</button>
+<button onclick="pressCalc('.')">.</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- AGE CALCULATOR -->
+<!-- This example calculates age from a birth year. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Age Calculator</h2>
+<div class="card">
+<p>
+The age calculator uses the current year and subtracts the birth year entered
+by the user. It also checks for empty or unrealistic values, which shows why
+validation is important in JavaScript.
+</p>
+<br>
+<input type="number" id="birthYear" aria-label="Birth year" placeholder="Enter Birth Year">
+<button class="btn btn-primary" onclick="calculateAge()">Calculate Age</button>
+<br><br>
+<h3 id="ageResult"></h3>
+</div>
+</div>
+</section>
+<!-- TODO APP -->
+<!-- This example adds new tasks to a list. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Interactive To-Do List</h2>
+<div class="card">
+<p>
+This to-do list helped me practise DOM manipulation. When a task is added, JavaScript
+creates a new li element, places the task text inside it and adds it to the list
+without reloading the page.
+</p>
+<br>
+<input type="text" id="taskInput" aria-label="Task name" placeholder="Enter Task">
+<button class="btn btn-primary" onclick="addTask()">Add Task</button>
+<ul id="taskList"></ul>
+</div>
+</div>
+</section>
+<!-- RANDOM QUOTE -->
+<!-- This example picks a random quote from an array. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Random Quote Generator</h2>
+<div class="card">
+<p>
+The quote generator uses an array of text values. JavaScript chooses a random
+position from the array and displays that quote on the page.
+</p>
+<br>
+<button class="btn btn-primary" onclick="generateQuote()">Generate Quote</button>
+<br><br>
+<h3 id="quote">Click the button to generate a quote.</h3>
+</div>
+</div>
+</section>
+<!-- QUIZ -->
+<!-- This quiz checks the selected answer. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Mini Quiz</h2>
+<div class="card">
+<p>
+The quiz uses a simple condition to check the selected answer. If the answer is
+HTML, a correct message appears. Otherwise, the page asks the user to try again.
+</p>
+<br>
+<h3>Which language is used to structure a webpage?</h3>
+<br>
+<button class="btn btn-outline" onclick="checkAnswer('html')">HTML</button>
+<button class="btn btn-outline" onclick="checkAnswer('css')">CSS</button>
+<button class="btn btn-outline" onclick="checkAnswer('javascript')">JavaScript</button>
+<br><br>
+<h3 id="quizResult"></h3>
+</div>
+</div>
+</section>
+<!-- FORM VALIDATION -->
+<!-- This form checks if the user left fields empty. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Form Validation Demo</h2>
+<div class="card">
+<p>
+Form validation checks that the user has entered both a name and an email before
+showing a success message. This is important because websites should guide users
+when information is missing.
+</p>
+<br>
+<form onsubmit="return validateForm()">
+<input type="text" id="name" aria-label="Name" placeholder="Enter Name">
+<input type="email" id="email" aria-label="Email" placeholder="Enter Email">
+<button type="submit" class="btn btn-primary">Submit</button>
+</form>
+<br>
+<h3 id="formOutput"></h3>
+</div>
+</div>
+</section>
+<!-- DOM MANIPULATION -->
+<!-- This example changes text using the DOM. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">DOM Manipulation Example</h2>
+<div class="card">
+<p id="domText">Click the button below to change this text.</p>
+<div class="learning-note">
+<strong>What this shows:</strong>
+the button finds the paragraph by its id and changes the text inside it. This is
+a simple example of how JavaScript can update content after the page has loaded.
+</div>
+<br>
+<button class="btn btn-primary" onclick="document.getElementById('domText').innerHTML='JavaScript successfully changed this content!'">Change Text</button>
+</div>
+</div>
+</section>
+<!-- THEME TOGGLE -->
+<!-- This button changes the page theme by adding a class. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Theme Toggle</h2>
+<div class="card">
+<p>
+JavaScript can dynamically change website appearance by adding or removing CSS
+classes. Here, the button changes the theme without editing the HTML directly,
+showing how scripts can control the page after it has loaded.
+</p>
+<br>
+<button class="btn btn-primary" onclick="toggleTheme()">Toggle Theme</button>
+</div>
+</div>
+</section>
+<!-- REFLECTION -->
+<!-- This is my reflection about practising JavaScript. -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Reflection</h2>
+<div class="card">
+<p>
+JavaScript was the part I had to practise the most. At the beginning, I found it
+harder than HTML and CSS because I had to think about logic, not only layout.
+After building small examples, the ideas started to make more sense.
+</p>
+<br>
+<p>
+The calculator, form validation and DOM examples helped me understand how a
+function can take input, check it and show a result on the page. I also learned
+that testing is important, because small mistakes in JavaScript can stop a whole
+feature from working.
+</p>
+<br>
+<p>
+I still need more practice, but these examples show the main skills I have
+worked on: events, variables, conditions, arrays and changing HTML content with
+the DOM.
+</p>
+<br>
+</div>
+</div>
+</section>
+<footer>
+<p>Created by Sandip</p>
+<p>CET138 ePortfolio</p>
+</footer>
+<script src="assets/js/script.js"></script>
+<!-- This file contains the functions for the examples above. -->
+</body>
+</html>
